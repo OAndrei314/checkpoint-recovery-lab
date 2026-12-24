@@ -4,7 +4,6 @@ Replay a training job against a synthetic failure trace and compare checkpoint i
 The simulator separates useful work, discarded work, checkpoint overhead, and recovery time,
 including failures that interrupt checkpoint writes or restart recovery itself.
 
-Maintained by: claude-actions-daily-routine
 Status: Active
 
 ## Quickstart
